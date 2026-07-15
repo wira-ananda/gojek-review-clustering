@@ -1,0 +1,6 @@
+﻿cluster,jumlah_review,rata_rata_score,median_score,rata_rata_panjang_review,cluster_label,top_keywords
+0,34,5.0,5.0,4.823529411764706,Review positif outlier / ucapan singkat,"hidup, simple, membuat, thanks, semakin, hehe, jadinya, it, isi, is, internet, install"
+1,54142,1.1650105278711536,1.0,18.747885190794577,Keluhan pengguna / rating rendah,"driver, tidak, ga, ada, gak, lama, gopay, mau, mahal, makin, padahal, malah"
+2,145951,4.785914450740317,5.0,5.5970359915314045,Review positif umum layanan Gojek,"mantap, bagus, good, baik, oke, cepat, top, mudah, ramah, driver, membantu, keren"
+3,12358,4.9035442628257,5.0,1.318659977342612,Review positif singkat dan kepuasan layanan,"ok, mantap, bagus, membantu, semua, baik, good, sejauh, cepat, semuanya, sip, is"
+4,12406,4.938013864259229,5.0,2.9976624214089957,Review apresiasi / membantu dan bermanfaat,"membantu, sekali, bagus, cukup, terimakasih, mantap, kasih, terima, bermanfaat, bagi, alhamdulillah, banyak"
